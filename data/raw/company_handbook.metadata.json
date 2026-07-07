@@ -1,0 +1,5 @@
+{
+  "classification": "internal",
+  "allowed_roles": ["employee", "hr"],
+  "allowed_users": []
+}

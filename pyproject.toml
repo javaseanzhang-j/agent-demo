@@ -1,0 +1,33 @@
+[project]
+name = "enterprise-kb-agent"
+version = "0.1.0"
+description = "基于 LangChain 的企业知识库问答 Agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "faiss-cpu>=1.8.0",
+  "langchain>=0.3.0",
+  "langchain-community>=0.3.0",
+  "langchain-openai>=0.2.0",
+  "langchain-text-splitters>=0.3.0",
+  "pydantic>=2.8.0",
+  "pypdf>=4.0.0",
+  "python-docx>=1.1.0",
+  "python-dotenv>=1.0.1",
+  "uvicorn[standard]>=0.30.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0"
+]
+
+[project.scripts]
+kb-agent = "enterprise_kb_agent.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
